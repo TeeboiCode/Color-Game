@@ -1,0 +1,57 @@
+body {
+  background: #232323;
+  margin: 0;
+  padding: 0;
+}
+
+.container {
+  max-width: 600px;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  margin: 0 auto;
+}
+
+.square {
+  background: purple;
+  width: 30%;
+  aspect-ratio: 1/1;
+  margin: 1.6%;
+  border-radius: 13px;
+}
+
+h1 {
+  color: #fff;
+  text-align: center;
+  background: steelblue;
+  padding: 20px 0;
+  margin: 0;
+}
+
+.message-container {
+  background: #fff;
+  text-align: center;
+  height: 30px;
+}
+
+#message_display {
+  color: #232323;
+  display: inline-block;
+  width: 20%;
+}
+
+button {
+  color: steelblue;
+  font-weight: 900;
+  letter-spacing: 1.2px;
+  border: none;
+  background: none;
+  text-transform: uppercase;
+  height: 100%;
+  transition: all 0.3s;
+}
+
+button:hover {
+  background: steelblue;
+  color: #fff;
+}
